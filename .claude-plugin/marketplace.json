@@ -31,7 +31,7 @@
       "name": "lumiere",
       "source": { "source": "url", "url": "https://github.com/s0nderlabs/lumiere.git" },
       "description": "Video perception for Claude Code: scene structure, motion analysis, narrative reads, exact token forecasting",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "author": { "name": "s0nderlabs" },
       "category": "vision",
       "keywords": ["video", "vision", "perception", "narrative", "tokens", "ffmpeg"]
