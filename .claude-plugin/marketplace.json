@@ -35,6 +35,15 @@
       "author": { "name": "s0nderlabs" },
       "category": "vision",
       "keywords": ["video", "vision", "perception", "narrative", "tokens", "ffmpeg", "zoom"]
+    },
+    {
+      "name": "health",
+      "source": { "source": "url", "url": "https://github.com/s0nderlabs/health.git" },
+      "description": "WHOOP channel plugin: recovery, sleep, and strain stream into Claude as events; Claude becomes your health instructor",
+      "version": "0.1.0",
+      "author": { "name": "s0nderlabs" },
+      "category": "health",
+      "keywords": ["whoop", "health", "recovery", "channel", "fitness", "coach"]
     }
   ]
 }
